@@ -1,0 +1,32 @@
+# Django 相关忽略规则
+*.log                    # 日志文件
+*.pot                    # 翻译模板文件
+*.pyc                    # Python 编译文件
+__pycache__/             # Python 缓存目录
+db.sqlite3               # SQLite 数据库文件
+media/                   # 用户上传的媒体文件
+
+# 虚拟环境
+.env                     # 环境变量文件
+.venv/                   # 虚拟环境目录
+env/                     # 环境目录
+venv/                    # 虚拟环境目录
+ENV/                     # 环境目录
+
+# IDE 配置文件
+.vscode/                 # VS Code 配置
+.idea/                   # PyCharm 配置
+*.swp                    # Vim 交换文件
+*.swo                    # Vim 交换文件
+
+# 操作系统生成的文件
+.DS_Store                # macOS 桌面服务存储
+Thumbs.db                # Windows 缩略图缓存
+Desktop.ini              # Windows 文件夹自定义
+
+# 其他
+*.sqlite3                # 其他 SQLite 数据库文件
+*.pid                    # 进程 ID 文件
+.coverage                # 测试覆盖率报告
+htmlcov/                 # HTML 测试覆盖率报告
+.pytest_cache/           # pytest 缓存
